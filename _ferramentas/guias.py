@@ -6,7 +6,7 @@ Regras da Amazon seguidas aqui: sem preço (preço só pode vir da API oficial),
 Amazon, links com a tag de associado, aviso de associado em todas as páginas.
 """
 
-TAG_AMAZON = "egopromocoes-20"  # troque aqui quando a Amazon liberar a tag nova
+TAG_AMAZON = "egopromocoe0e-20"  # troque aqui quando a Amazon liberar a tag nova
 
 GUIAS = [
     {
