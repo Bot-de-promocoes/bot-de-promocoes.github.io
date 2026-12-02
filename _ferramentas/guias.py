@@ -251,4 +251,101 @@ GUIAS = [
 <p class="aviso">Medicamento de uso veterinário. Consulte o médico-veterinário antes de usar.</p>
 """,
     },
+    {
+        "slug": "whey-growth-basic",
+        "tema": "Fit",
+        "titulo": "Basic Whey da Growth: para quem é e como comparar com o whey concentrado",
+        "resumo": "Um blend de proteínas barato. Entenda o que você leva e quando vale mais a pena o concentrado.",
+        "asin": "B0HDFLQY34",
+        "produto": "Basic Whey Growth Supplements, sabor baunilha",
+        "corpo": """
+<p>A Growth Supplements é uma das marcas de suplemento mais vendidas no Brasil, e o Basic Whey é a linha de entrada dela. Antes de comprar, vale entender a diferença entre ele e um whey concentrado, porque os dois não entregam a mesma coisa.</p>
+<h2>O que é o Basic Whey</h2>
+<p>É um <b>blend de proteínas</b>: mistura whey protein concentrado e isolado com outras fontes, como albumina, caseína e proteína isolada de soja. Isso deixa o produto mais barato por quilo.</p>
+<h2>A conta que importa: proteína por dose</h2>
+<p>O ponto principal é a concentração. Tabelas nutricionais publicadas do Basic indicam algo em torno de <b>10 g de proteína a cada 30 g de pó</b>, com uma parte boa de carboidratos. Um whey concentrado típico entrega mais que o dobro disso na mesma porção. Por isso, compare sempre o <b>preço por grama de proteína</b>, e não o preço do pacote.</p>
+<p>Como fazer a conta: divida o preço pela quantidade total de proteína do pacote (proteína por dose × número de doses). O rótulo traz os dois números.</p>
+<h2>Para quem é</h2>
+<p>Para quem quer complementar a alimentação com orçamento apertado, gosta de usar o pó em receitas (vitamina, panqueca, mingau) ou não se importa com algumas calorias extras de carboidrato. Para quem está em dieta com controle rígido de calorias, o concentrado ou o isolado costumam fazer mais sentido.</p>
+<h2>O que considerar</h2>
+<p>Contém lactose e proteína do leite; quem tem intolerância deve olhar com cuidado. Confira sempre a tabela nutricional do lote que você está comprando, porque as fórmulas podem mudar.</p>
+<h2>Nossa dica</h2>
+<p>O sabor baunilha é o mais versátil: combina com frutas, café e aveia. Bater com banana e leite gelado resolve um café da manhã reforçado em dois minutos.</p>
+<p class="aviso">Suplemento alimentar. Consulte um nutricionista ou médico para saber a quantidade adequada para você.</p>
+""",
+    },
+    {
+        "slug": "kit-pesca-completo-iniciante",
+        "tema": "Pescaria e camping",
+        "titulo": "Kit de pesca completo para iniciante: o que precisa ter e como começar",
+        "resumo": "Vara, molinete e acessórios num estojo só. O que conferir para não comprar errado.",
+        "asin": "B0FLZ9WN3F",
+        "produto": "Kit de pesca completo com vara, molinete, estojo e acessórios",
+        "corpo": """
+<p>Quem está começando na pesca costuma travar na mesma dúvida: que vara, que molinete, que linha, que anzol? Um kit completo resolve isso de uma vez e é uma forma barata de descobrir se o hobby vai pegar.</p>
+<h2>Para quem é</h2>
+<p>Para iniciantes, para quem quer levar os filhos para pescar em pesqueiro ou represa, ou para ter um equipamento reserva no carro. Pescadores experientes, que já sabem qual peixe querem e em que tipo de água, vão preferir montar o equipamento peça por peça.</p>
+<h2>O que conferir num kit</h2>
+<ul>
+<li><b>Vara e molinete compatíveis:</b> no kit isso já vem resolvido, uma das grandes vantagens.</li>
+<li><b>Linha já enrolada ou não:</b> se vier separada, enrole com a linha bem esticada, para não embolar no primeiro arremesso.</li>
+<li><b>Acessórios:</b> anzóis de tamanhos variados, chumbadas, boias e giradores cobrem a maior parte das pescarias de água doce.</li>
+<li><b>Estojo:</b> protege a vara (que é a peça mais frágil) e mantém tudo organizado no transporte.</li>
+</ul>
+<h2>O que considerar</h2>
+<p>Kits completos são pensados para peixes pequenos e médios, como tilápia, lambari e pacu de pesqueiro. Para peixes grandes ou pesca no mar, o ideal é um equipamento mais robusto.</p>
+<h2>Nossa dica</h2>
+<p>Antes da primeira pescaria, treine arremessos no quintal ou num campo aberto, só com a chumbada, sem anzol. Dez minutos de treino evitam muita linha embolada na beira d'água. E confira as regras de pesca da sua região: alguns lugares exigem licença e têm período de defeso.</p>
+""",
+    },
+    {
+        "slug": "top-feminino-preto-basico",
+        "tema": "Roupas",
+        "titulo": "Top feminino preto: a peça curinga para treino e dia a dia",
+        "resumo": "Como escolher o top certo pelo tipo de atividade, tamanho e tecido.",
+        "asin": "B0DZ34WXST",
+        "produto": "The Perfect Top feminino, preto",
+        "corpo": """
+<p>O top preto básico é das peças mais versáteis do guarda-roupa: vai da academia ao look casual com uma camisa aberta por cima. Mas nem todo top serve para tudo.</p>
+<h2>Escolha pelo tipo de atividade</h2>
+<ul>
+<li><b>Baixo impacto</b> (yoga, pilates, musculação leve, dia a dia): tops mais leves e confortáveis, como o modelo indicado, funcionam bem.</li>
+<li><b>Alto impacto</b> (corrida, funcional, dança): procure tops de sustentação alta, com faixa inferior mais larga e alças firmes.</li>
+</ul>
+<h2>O que observar</h2>
+<ul>
+<li><b>Tecido:</b> poliamida com elastano seca rápido e não fica transparente quando estica.</li>
+<li><b>Tamanho:</b> o top deve ficar firme sem apertar. Se marca a pele ou dificulta a respiração, está pequeno; se sobe durante o movimento, está grande.</li>
+<li><b>Bojo:</b> removível é mais prático para lavar e ajustar.</li>
+</ul>
+<h2>Por que preto</h2>
+<p>Combina com qualquer legging ou short, disfarça marcas de suor e não fica transparente. Se for ter um top só, que seja preto.</p>
+<h2>Nossa dica</h2>
+<p>Lave do avesso, em água fria e sem amaciante. O amaciante reduz a elasticidade do tecido e o top perde a sustentação mais rápido.</p>
+""",
+    },
+    {
+        "slug": "camiseta-termica-lupo",
+        "tema": "Roupas",
+        "titulo": "Camiseta térmica Lupo: como usar a segunda pele no frio e no treino",
+        "resumo": "O que a camiseta térmica faz, quando ela ajuda e quando atrapalha.",
+        "asin": "B0BC9RMXXN",
+        "produto": "Camiseta térmica masculina Lupo (75040-002)",
+        "corpo": """
+<p>A camiseta térmica, também chamada de segunda pele, é aquela peça justa que fica por baixo da roupa. Ela parece simples, mas faz diferença em dia frio, em viagem para a serra e até no treino ao ar livre de manhã cedo.</p>
+<h2>Como ela funciona</h2>
+<p>A ideia é manter uma camada de ar aquecido junto ao corpo e afastar o suor da pele. Por isso ela é justa: folgada, perde boa parte da função. A Lupo, marca brasileira conhecida por meias e roupas esportivas, tem uma linha grande dessas peças.</p>
+<h2>Para quem é</h2>
+<ul>
+<li>Quem mora em cidade fria ou viaja para lugares com inverno forte.</li>
+<li>Quem corre, pedala ou trabalha ao ar livre cedo, quando o frio aperta.</li>
+<li>Quem pesca ou acampa e passa a noite fora.</li>
+<li>Quem quer usar por baixo da camisa social sem ficar com volume.</li>
+</ul>
+<h2>O que considerar</h2>
+<p>Ela não foi feita para o calor: em dia quente, aumenta a sensação de abafamento. O tamanho também conta: na dúvida entre dois, prefira o que fica justo sem apertar.</p>
+<h2>Nossa dica</h2>
+<p>Use em camadas: térmica por baixo, uma blusa por cima e, se ventar, um corta-vento. Três camadas finas esquentam mais e são mais práticas que um casaco pesado, porque dá para tirar uma conforme a temperatura muda.</p>
+""",
+    },
 ]
