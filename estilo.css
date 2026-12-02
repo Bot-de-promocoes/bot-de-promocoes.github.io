@@ -1,0 +1,67 @@
+/* Estilo das páginas de guias (mesmas cores e fontes da página inicial). */
+:root {
+  --brand: #1871e9; --brand-deep: #0f4fa8; --brand-tint: #eaf2fd;
+  --ink: #0f1a2b; --muted: #55627a; --line: #dde3ec; --paper: #ffffff; --bg: #f5f7fb;
+  --font: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --brand: #4b93f5; --brand-deep: #0d3a7a; --brand-tint: #13233d;
+    --ink: #e8eef8; --muted: #9aa8bf; --line: #26324a; --paper: #111a2b; --bg: #0b1220;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; font-family: var(--font); color: var(--ink); background: var(--bg); line-height: 1.65; font-size: 17px; }
+img { max-width: 100%; display: block; }
+a { color: var(--brand); }
+a:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+.estreito { max-width: 760px; }
+h1, h2 { text-wrap: balance; letter-spacing: -.015em; }
+
+.topbar { background: var(--paper); border-bottom: 1px solid var(--line); }
+.topbar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 14px; padding-bottom: 14px; }
+.brand { display: flex; align-items: center; gap: 12px; color: inherit; text-decoration: none; }
+.brand img { width: 40px; height: 40px; border-radius: 9px; }
+.brand strong { display: block; font-size: 17px; font-weight: 700; }
+.brand small { display: block; font-size: 13px; color: var(--muted); }
+.nav { display: flex; gap: 18px; font-size: 15px; font-weight: 500; }
+.nav a { color: var(--ink); text-decoration: none; }
+.nav a:hover { color: var(--brand); }
+
+.artigo { background: var(--paper); border-bottom: 1px solid var(--line); padding: 40px 0 56px; }
+.artigo h1 { font-size: clamp(28px, 4.4vw, 40px); line-height: 1.15; margin: 8px 0 10px; }
+.artigo h2 { font-size: 22px; margin: 36px 0 10px; }
+.artigo ul { padding-left: 22px; }
+.artigo li { margin-bottom: 8px; }
+.migalha { font-family: var(--mono); font-size: 13px; color: var(--muted); margin: 0; }
+.migalha a { text-decoration: none; }
+.meta { color: var(--muted); font-size: 14px; margin: 0 0 18px; }
+.linha-fina { font-size: 19px; color: var(--muted); margin: 0 0 24px; }
+.tag { font-family: var(--mono); font-size: 12px; letter-spacing: .06em; color: var(--brand); text-transform: uppercase; display: block; }
+
+.produto { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; border: 1px solid var(--line); border-left: 4px solid var(--brand); border-radius: 10px; padding: 16px 18px; margin: 28px 0; background: var(--bg); }
+.produto b { display: block; font-size: 16px; }
+.botao { background: var(--brand); color: #fff; text-decoration: none; font-weight: 600; font-size: 15px; padding: 10px 18px; border-radius: 8px; white-space: nowrap; }
+.botao:hover { background: var(--brand-deep); }
+.aviso { font-size: 14px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 12px; margin-top: 28px; }
+.divulgacao { font-size: 14px; color: var(--muted); margin-top: 28px; }
+.vizinhos { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 15px; }
+.vizinhos a { text-decoration: none; }
+.vizinhos a:last-child:not(:first-child) { text-align: right; }
+@media (max-width: 600px) { .vizinhos { grid-template-columns: 1fr; } .vizinhos a:last-child:not(:first-child) { text-align: left; } }
+
+.cartoes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+@media (max-width: 640px) { .cartoes { grid-template-columns: 1fr; } }
+.cartao { display: flex; flex-direction: column; gap: 6px; border: 1px solid var(--line); border-radius: 12px; padding: 18px; background: var(--paper); color: inherit; text-decoration: none; }
+.cartao:hover { border-color: var(--brand); }
+.cartao b { font-size: 16.5px; line-height: 1.35; }
+.cartao span:last-child { color: var(--muted); font-size: 14.5px; }
+
+footer { padding: 28px 0 44px; color: var(--muted); font-size: 13.5px; }
+footer .wrap { display: flex; align-items: flex-start; gap: 12px; }
+footer img { width: 28px; height: 28px; border-radius: 6px; flex: none; }
